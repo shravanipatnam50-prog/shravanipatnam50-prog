@@ -136,3 +136,15 @@ A productivity-focused project designed to support focus and task management.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7928CA,50:3964C3,100:00C9D8&height=120&section=footer" width="100%"/>
 
 </div>
+
+---
+
+## 🐍 My Contribution Journey
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shravanipatnam50-prog/shravanipatnam50-prog/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shravanipatnam50-prog/shravanipatnam50-prog/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/shravanipatnam50-prog/shravanipatnam50-prog/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
